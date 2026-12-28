@@ -1,6 +1,8 @@
 # Xiaohongshu MCP Launch Scripts
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/social-commerce-publishing-workflow.html)
+
+## How do I start and stop a Xiaohongshu MCP server on macOS?
 
 Manage QR login, startup and shutdown for a local Xiaohongshu MCP service with three macOS scripts.
 

@@ -1,6 +1,8 @@
 # 小红书图文发布服务脚本
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/social-commerce-publishing-workflow.html)
+
+## 在 macOS 怎么启动小红书 MCP 并确认登录状态？
 
 用三个 macOS 脚本管理本地小红书服务的扫码登录、启动和停止，供支持 MCP 的客户端连接。
 
