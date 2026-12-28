@@ -19,6 +19,8 @@ After signing in, run `curl http://127.0.0.1:18060/health` in another terminal. 
 
 ## Usage notes
 
+All three command files passed zsh -n syntax checks. No account login or online publishing was tested.
+
 The scripts do not publish posts on their own. Run the stop script after use. Keep `runtime/data/cookies.json` private on your machine.
 
 ## Files and resources
