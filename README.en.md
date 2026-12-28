@@ -1,15 +1,24 @@
-# social-commerce-publishing-workflow
+# Xiaohongshu MCP Launch Scripts
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**Local setup scripts and workflow notes for social commerce publishing.**
+Manage QR login, startup and shutdown for a local Xiaohongshu MCP service with three macOS scripts.
 
-Review the wrapper scripts and set up the upstream MCP service locally before using the workflow.
+## Quick start
 
-## Getting started
+The repository contains wrappers only. Place compatible xiaohongshu-login and xiaohongshu-mcp binaries in `runtime/bin/` and create `runtime/data/` for session state.
 
-Read the setup note and inspect the local launch scripts.
+```sh
+zsh 扫码登录小红书.command
+zsh 启动小红书服务.command
+```
 
-## Project entry point
+After signing in, run `curl http://127.0.0.1:18060/health` in another terminal. Connect your MCP client to http://127.0.0.1:18060/mcp once healthy.
 
-[使用说明.md](%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+## Usage notes
+
+The scripts do not publish posts on their own. Run the stop script after use. Keep `runtime/data/cookies.json` private on your machine.
+
+## Files and resources
+
+[扫码登录小红书.command](%E6%89%AB%E7%A0%81%E7%99%BB%E5%BD%95%E5%B0%8F%E7%BA%A2%E4%B9%A6.command) · [启动小红书服务.command](%E5%90%AF%E5%8A%A8%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%9C%8D%E5%8A%A1.command) · [停止小红书服务.command](%E5%81%9C%E6%AD%A2%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%9C%8D%E5%8A%A1.command)
